@@ -1,0 +1,75 @@
+11월 최종 DICOM 파일 기본 정보
+================================================================================
+
+파일 경로: /home/ubuntu/upload/251105_Final_00001.dcm
+Transfer Syntax UID: 1.2.840.10008.1.2.1
+
+이미지 크기: 4260 x 4260
+Bits Allocated: 16
+Bits Stored: 16
+Pixel Representation: 0
+Samples Per Pixel: 1
+
+Pixel Data 크기: 36295200 bytes
+예상 Pixel Data 크기: 36295200 bytes
+
+================================================================================
+전체 DICOM 태그 목록
+================================================================================
+(0008,0005)          CS   Specific Character Set                   = ISO_IR 192
+(0008,0008)          CS   Image Type                               = ORIGINAL/PRIMARY
+(0008,0016)          UI   SOP Class UID                            = 1.2.840.10008.5.1.4.1.1.1.1
+(0008,0018)          UI   SOP Instance UID                         = 1.2.392.200036.9123.100.121.20250812115328.1
+(0008,0020)          DA   Study Date                               = 20251104
+(0008,0022)          DA   Acquisition Date                         = 6553518865535
+(0008,0030)          TM   Study Time                               = 131601.000870
+(0008,0032)          TM   Acquisition Time                         = 497920000.000000
+(0008,0050)          SH   Accession Number                         = 
+(0008,0070)          LO   Manufacturer                             = TECHVALLEY
+(0008,0090)          PN   Referring Physician's Name               = 
+(0008,1070)          PN   Operators' Name                          = Kim Jong Suk
+(0008,1090)          LO   Manufacturer's Model Name                = TVX-IL600CT
+(0010,0010)          PN   Patient's Name                           = Regulating Wing
+(0010,0020)          LO   Patient ID                               = F210
+(0010,0030)          DA   Patient's Birth Date                     = 
+(0010,0040)          CS   Patient's Sex                            = O
+(0018,0060)          DS   KVP                                      = 0
+(0018,1000)          LO   Device Serial Number                     = IL600CT-240124
+(0018,1150)          IS   Exposure Time                            = 0
+(0018,1152)          IS   Exposure                                 = 0
+(0018,1164)          DS   Imager Pixel Spacing                     = [0.1, 0.1]
+(0018,7004)          CS   Detector Type                            = SCINTILLATOR
+(0020,000D)          UI   Study Instance UID                       = 1.2.392.200036.9123.100.121.20250812115328
+(0020,000E)          UI   Series Instance UID                      = 1.2.392.200036.9123.100.121.20250812115328
+(0020,0010)          SH   Study ID                                 = TV-NDT-DR-001
+(0020,0011)          IS   Series Number                            = 1
+(0020,0013)          IS   Instance Number                          = 1
+(0028,0002)          US   Samples per Pixel                        = 1
+(0028,0004)          CS   Photometric Interpretation               = MONOCHROME2
+(0028,0010)          US   Rows                                     = 4260
+(0028,0011)          US   Columns                                  = 4260
+(0028,0030)          DS   Pixel Spacing                            = [3.5e-002, 3.5e-002]
+(0028,0100)          US   Bits Allocated                           = 16
+(0028,0101)          US   Bits Stored                              = 16
+(0028,0102)          US   High Bit                                 = 15
+(0028,0103)          US   Pixel Representation                     = 0
+(0028,0A04)          LO   Pixel Spacing Calibration Description    = 2.5
+(300A,0214)          CS   Source Type                              = POINT
+(300A,0226)          LO   Source Isotope Name                      = Tube(COMET)
+(7FE0,0010)          OW   Pixel Data                               = b'Zt\xa2t\x80tYt\xc9t\xe7t%t)t\x8cs\xabsNs4s\xaar\x83r\x82r\x87rbs_r\x80r\x9cq\xe3q#sVrUr\x0br]r\xdf...
+
+총 41개의 태그
+
+================================================================================
+파일 메타 정보
+================================================================================
+(0002,0000)          UL   File Meta Information Group Length       = 130
+(0002,0001)          OB   File Meta Information Version            = b'\x00\x01'
+(0002,0002)          UI   Media Storage SOP Class UID              = 1.2.840.10008.5.1.4.1.1.1.1
+(0002,0003)          UI   Media Storage SOP Instance UID           = 1.2.392.200036.9123.100.121.20250812115328.1
+(0002,0010)          UI   Transfer Syntax UID                      = 1.2.840.10008.1.2.1
+
+================================================================================
+XML 생성을 위한 태그 정보 (PixelData 제외)
+================================================================================
+XML 구조가 '/home/ubuntu/november_extracted.xml'에 저장되었습니다.

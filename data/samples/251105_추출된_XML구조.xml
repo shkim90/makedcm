@@ -1,0 +1,162 @@
+<DicomMetadata>
+  <DicomTag>
+    <Tag>(0008,0005)</Tag><!-- Specific Character Set -->
+    <Value>ISO_IR 192</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,0008)</Tag><!-- Image Type -->
+    <Value>ORIGINAL/PRIMARY</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,0016)</Tag><!-- SOP Class UID -->
+    <Value>1.2.840.10008.5.1.4.1.1.1.1</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,0018)</Tag><!-- SOP Instance UID -->
+    <Value>1.2.392.200036.9123.100.121.20250812115328.1</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,0020)</Tag><!-- Study Date -->
+    <Value>20251104</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,0022)</Tag><!-- Acquisition Date -->
+    <Value>6553518865535</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,0030)</Tag><!-- Study Time -->
+    <Value>131601.000870</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,0032)</Tag><!-- Acquisition Time -->
+    <Value>497920000.000000</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,0050)</Tag><!-- Accession Number -->
+    <Value></Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,0070)</Tag><!-- Manufacturer -->
+    <Value>TECHVALLEY</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,0090)</Tag><!-- Referring Physician's Name -->
+    <Value></Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,1070)</Tag><!-- Operators' Name -->
+    <Value>K\i\m\ \J\o\n\g\ \S\u\k</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,1090)</Tag><!-- Manufacturer's Model Name -->
+    <Value>TVX-IL600CT</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0010,0010)</Tag><!-- Patient's Name -->
+    <Value>R\e\g\u\l\a\t\i\n\g\ \W\i\n\g</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0010,0020)</Tag><!-- Patient ID -->
+    <Value>F210</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0010,0030)</Tag><!-- Patient's Birth Date -->
+    <Value></Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0010,0040)</Tag><!-- Patient's Sex -->
+    <Value>O</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0018,0060)</Tag><!-- KVP -->
+    <Value>0</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0018,1000)</Tag><!-- Device Serial Number -->
+    <Value>IL600CT-240124</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0018,1150)</Tag><!-- Exposure Time -->
+    <Value>0</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0018,1152)</Tag><!-- Exposure -->
+    <Value>0</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0018,1164)</Tag><!-- Imager Pixel Spacing -->
+    <Value>0.1\0.1</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0018,7004)</Tag><!-- Detector Type -->
+    <Value>SCINTILLATOR</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0020,000D)</Tag><!-- Study Instance UID -->
+    <Value>1.2.392.200036.9123.100.121.20250812115328</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0020,000E)</Tag><!-- Series Instance UID -->
+    <Value>1.2.392.200036.9123.100.121.20250812115328</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0020,0010)</Tag><!-- Study ID -->
+    <Value>TV-NDT-DR-001</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0020,0011)</Tag><!-- Series Number -->
+    <Value>1</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0020,0013)</Tag><!-- Instance Number -->
+    <Value>1</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0028,0002)</Tag><!-- Samples per Pixel -->
+    <Value>1</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0028,0004)</Tag><!-- Photometric Interpretation -->
+    <Value>MONOCHROME2</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0028,0010)</Tag><!-- Rows -->
+    <Value>4260</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0028,0011)</Tag><!-- Columns -->
+    <Value>4260</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0028,0030)</Tag><!-- Pixel Spacing -->
+    <Value>3.5e-002\3.5e-002</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0028,0100)</Tag><!-- Bits Allocated -->
+    <Value>16</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0028,0101)</Tag><!-- Bits Stored -->
+    <Value>16</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0028,0102)</Tag><!-- High Bit -->
+    <Value>15</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0028,0103)</Tag><!-- Pixel Representation -->
+    <Value>0</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0028,0A04)</Tag><!-- Pixel Spacing Calibration Description -->
+    <Value>2.5</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(300A,0214)</Tag><!-- Source Type -->
+    <Value>POINT</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(300A,0226)</Tag><!-- Source Isotope Name -->
+    <Value>Tube(COMET)</Value>
+  </DicomTag>
+</DicomMetadata>

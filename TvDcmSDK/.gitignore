@@ -1,0 +1,19 @@
+# 빌드 결과물
+build/
+bin/
+lib/
+out/
+
+# 패키지 매니저 및 외부 라이브러리
+vcpkg/
+vcpkg_installed/
+
+# 생성된 DICOM 및 데이터 파일
+*.dcm
+*.raw
+*.xml
+
+# VS Code 설정 및 캐시
+.vscode/
+.cmake/
+CMakeLists.txt.user

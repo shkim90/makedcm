@@ -1,0 +1,50 @@
+DICOM 파일 기본 정보
+================================================================================
+
+파일 경로: /home/ubuntu/upload/output_250808.dcm
+Transfer Syntax UID: 1.2.840.10008.1.2.1
+
+이미지 크기: 3720 x 3740
+Bits Allocated: 16
+Bits Stored: 16
+Pixel Representation: 0
+Samples Per Pixel: 1
+
+Pixel Data 크기: 27825600 bytes
+
+================================================================================
+전체 DICOM 태그 목록 (처음 50개)
+================================================================================
+(0008,0008) Image Type: ['ORIGINAL', 'PRIMARY']
+(0008,0016) SOP Class UID: 1.2.840.10008.5.1.4.1.1.1.1
+(0008,0018) SOP Instance UID: 1.2.392.200036.9123.100.121.20250717000123.1
+(0008,0022) Acquisition Date: 20250717
+(0008,0032) Acquisition Time: 134625
+(0008,0070) Manufacturer: TECHVALLEY
+(0008,1070) Operators' Name: Kim Jong Suk
+(0008,1090) Manufacturer's Model Name: TVX-IL600CT
+(0010,0010) Patient's Name: Welding Plate
+(0010,0020) Patient ID: UT-12340
+(0018,0060) KVP: 80
+(0018,1000) Device Serial Number: IL600CT-240124
+(0018,1150) Exposure Time: 2000
+(0018,1152) Exposure: 60
+(0018,1164) Imager Pixel Spacing: [0.1, 0.1]
+(0018,7004) Detector Type: SCINTILLATOR
+(0020,000D) Study Instance UID: 1.2.392.200036.9123.100.121.20250717000123
+(0020,000E) Series Instance UID: 1.2.392.200036.9123.100.121.20250717000123
+(0020,0010) Study ID: TV-NDT-DR-001
+(0028,0002) Samples per Pixel: 1
+(0028,0004) Photometric Interpretation: MONOCHROME2
+(0028,0008) Number of Frames: 1
+(0028,0010) Rows: 3720
+(0028,0011) Columns: 3740
+(0028,0030) Pixel Spacing: [0.035, 0.035]
+(0028,0100) Bits Allocated: 16
+(0028,0101) Bits Stored: 16
+(0028,0102) High Bit: 15
+(0028,0103) Pixel Representation: 0
+(0028,0A04) Pixel Spacing Calibration Description: 2.5
+(300A,0214) Source Type: POINT
+(300A,0226) Source Isotope Name: Tube(COMET)
+(Content truncated due to size limit. Use line ranges to read remaining content)
